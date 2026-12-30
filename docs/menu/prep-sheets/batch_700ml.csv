@@ -1,44 +1,44 @@
-﻿Batch,Ingredient,Amount,Unit,Pour_ml_per_drink,Keep
-Summer Fling,Tequila,350,ml,65,Fridge
-Summer Fling,Mezcal,150,ml,,
-Summer Fling,Floc de Gascogne,100,ml,,
-Summer Fling,Agave,100,ml,,
-Summer Fling,Chilli bitters,10,ml,,
-A Rosy Invitation,Watermelon jerky rum,200,ml,70,Fridge
-A Rosy Invitation,Cucumber rum,50,ml,,
-A Rosy Invitation,Lillet Rosé,200,ml,,
-A Rosy Invitation,Cointreau,150,ml,,
-A Rosy Invitation,Absinthe,15,ml,,
-A Rosy Invitation,Rose syrup,30,ml,,
-A Rosy Invitation,Sugar syrup,70,ml,,
-Pisco Ma Chérie,Pisco,180,ml,100,Ice well
-Pisco Ma Chérie,Black pepper vodka,60,ml,,
-Pisco Ma Chérie,Elegante Medium sherry,210,ml,,
-Pisco Ma Chérie,Strawberry shrub,210,ml,,
-Dirty Martini Spritz,Gin,200,ml,60,Fridge
-Dirty Martini Spritz,Dry vermouth,225,ml,,
-Dirty Martini Spritz,Olive brine,225,ml,,
-Dirty Martini Spritz,Orange bitters,8,ml,,
-House Gin Martini,Gin (2 Pound 10),550,ml,70,Fridge
-House Gin Martini,Dry vermouth,100,ml,,
-House Gin Martini,Manzanilla,50,ml,,
-House Gin Martini,Orange bitters,8,ml,,
-House Vodka Martini,Vodka,550,ml,70,Fridge
-House Vodka Martini,Italicus,75,ml,,
-House Vodka Martini,Dry vermouth,75,ml,,
-House Vodka Martini,Saline 20%,1,ml,,
-Tomato Martini,Sun-dried tomato & rosemary gin,550,ml,70,Fridge
-Tomato Martini,Artichoke vermouth,150,ml,,
-Tomato Martini,Saline 20%,2,ml,,
-Cornichon Gibson,Cornichon vodka,490,ml,70,Fridge
-Cornichon Gibson,Yellow Chartreuse,50,ml,,
-Cornichon Gibson,Dry vermouth,100,ml,,
-Cornichon Gibson,Cornichon brine,50,ml,,
-Cornichon Gibson,White wine vinegar,10,ml,,
-"Sangria Tinto (syrup, 10 serves)",Spiced wine reduction,350,ml,75,Fridge
-"Sangria Tinto (syrup, 10 serves)",Brandy,100,ml,,
-"Sangria Tinto (syrup, 10 serves)",House vodka,100,ml,,
-"Sangria Tinto (syrup, 10 serves)",Aperol,50,ml,,
-"Sangria Tinto (syrup, 10 serves)",Guignolet Kirsch,150,ml,,
-"Sangria Tinto (syrup, 10 serves)",Angostura bitters,16,ml,,
-"Sangria Tinto (syrup, 10 serves)",Potassium sorbate 10%,4,ml,,
+﻿Batch,Makes,Ingredient,Amount,Pour_ml_per_drink,Keep
+Summer Fling,about 11 drinks,Tequila,350 ml,65,Fridge
+Summer Fling,,Mezcal,150 ml,,
+Summer Fling,,"Floc de Gascogne BLANC (white, not the rouge)",100 ml,,
+Summer Fling,,Agave,100 ml,,
+Summer Fling,,Chilli bitters,10 ml,,
+A Rosy Invitation,10 drinks,Watermelon & cucumber rum (house prep),250 ml,70,Fridge
+A Rosy Invitation,,Lillet Rosé,200 ml,,
+A Rosy Invitation,,Cointreau,150 ml,,
+A Rosy Invitation,,Absinthe,15 ml,,
+A Rosy Invitation,,Rose syrup (Monin),30 ml,,
+A Rosy Invitation,,Sugar syrup 1:1,70 ml,,
+Pisco Ma Chérie,6 drinks,Pisco,180 ml,100,Ice well
+Pisco Ma Chérie,,Black pepper vodka (house prep),60 ml,,
+Pisco Ma Chérie,,Elegante Medium sherry,210 ml,,
+Pisco Ma Chérie,,Strawberry shrub (house prep),210 ml,,
+Sangria Tinto syrup,10 serves,Spiced wine reduction (house prep),350 ml,75,Fridge
+Sangria Tinto syrup,,Brandy,100 ml,,
+Sangria Tinto syrup,,House vodka,100 ml,,
+Sangria Tinto syrup,,Aperol,50 ml,,
+Sangria Tinto syrup,,Guignolet Kirsch,150 ml,,
+Sangria Tinto syrup,,Angostura bitters,16 ml (20 dashes),,
+Sangria Tinto syrup,,Potassium sorbate 10%,4 ml,,
+Dirty Martini Spritz,10 drinks,Gin,200 ml,60,Fridge
+Dirty Martini Spritz,,Vermouth bianco,225 ml,,
+Dirty Martini Spritz,,Olive brine (from the jar),225 ml,,
+Dirty Martini Spritz,,Orange bitters,8 ml,,
+House Gin Martini,10 drinks,Gin (2 Pound 10),550 ml,70,Fridge
+House Gin Martini,,Dry vermouth,100 ml,,
+House Gin Martini,,Manzanilla (or Fino sherry),50 ml,,
+House Gin Martini,,Orange bitters,8 ml,,
+House Vodka Martini,10 drinks,Vodka,550 ml,70,Fridge
+House Vodka Martini,,Italicus,75 ml,,
+House Vodka Martini,,Dry vermouth,75 ml,,
+House Vodka Martini,,Saline 20%,1 ml,,
+Tomato Martini,10 drinks,Tomato gin (house prep),525 ml,70,Fridge
+Tomato Martini,,Tomato water (house prep),100 ml,,
+Tomato Martini,,Artichoke vermouth,75 ml,,
+Tomato Martini,,Saline 20%,3 ml,,
+Cornichon Gibson,10 drinks,Cornichon vodka (house prep),490 ml,70,Fridge
+Cornichon Gibson,,Yellow Chartreuse,50 ml,,
+Cornichon Gibson,,Dry vermouth,100 ml,,
+Cornichon Gibson,,Cornichon brine,50 ml,,
+Cornichon Gibson,,White wine vinegar,10 ml,,

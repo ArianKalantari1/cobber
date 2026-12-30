@@ -126,3 +126,12 @@ brine ice, a few drops of 20% saline, olives marinated in the batch bottle.
   - Serve: 75 ml syrup + 45 ml red wine (Cabernet Merlot), shaken with ice, no orange slice, dumped. About 1.4 std drinks. Ari: "fantastic".
 - Sangria reduction photo guide (Ari, 18 Dec): 9 photos of Ari's batch in docs/menu/prep-sheets/photos/sangria/, laid out as sangria-reduction-photo-guide.pdf (A4 landscape). Seen in the photos: house vodka is Foundations 5 L at 37% (not 40%; lowers the syrup by well under 1% ABV); cherries are Marco Polo Morello pitted, 670 g jars; the wine box under the bench is Elegre Red Cooking Wine (check the label for added salt). Several cinnamon sticks and star anise go in; counts still to confirm.
 - Sangria Tinto details (Ari, 18 Dec): reduction spices per 3 L wine are 3 cinnamon sticks, 2 star anise, 8 cloves and a little grated nutmeg; a tiny pinch of salt from now on (Ari had left it out); acid is 10 g citric + 5 g malic. Angostura at 2 dashes per drink, so 16 ml (20 dashes) in the 10-serve syrup batch (Aperol carries most of the bitterness).
+- Final sheet pass (Ari, 30 Dec):
+  - Summer Fling: Floc de Gascogne must be the BLANC (white), not the rouge; staff had used the wrong one.
+  - Dirty Martini Spritz: vermouth bianco replaces dry vermouth (sweeter); no chilli; garnish is 3 olives on a pick; olive brine straight from the jar.
+  - A Rosy Invitation: one line of 250 ml watermelon & cucumber rum (one infusion). Sugar syrup is 1:1; rose syrup is Monin (store-bought).
+  - Pisco Ma Chérie: black pepper vodka stays at 60 ml per 6-drink batch.
+  - House Gin Martini: Fino sherry is the stand-in if there is no Manzanilla.
+  - Tomato Martini (benched, approved): 525 tomato gin / 100 tomato water / 75 artichoke vermouth / 3 ml plain 20% saline per 10 drinks. Tomato gin 600 ml gin + 160 g dry-packed sun-dried tomatoes, room temp, strain 48 h; rosemary optional, last 2 h only. Tomato water = blitz fresh tomatoes and fine strain; no MSG.
+  - Cornichon vodka prep scaled to 1.5x (about 675 ml) so one prep covers a 490 ml batch.
+  - Sheets are now built by scripts/build_prep_sheets.py (in the repo, so it survives container resets).
